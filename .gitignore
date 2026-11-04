@@ -1,0 +1,15 @@
+# sirovi podaci, reprezentacije i modeli (veliki, idu na Google Drive)
+data/raw/
+features/
+models/
+*.joblib
+*.bin
+*.safetensors
+*.pt
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env

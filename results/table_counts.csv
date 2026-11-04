@@ -1,0 +1,7 @@
+dataset,split,ukupno,anger,fear,joy,sadness,surprise
+dair,train,15969,2155,1933,6649,4664,568
+dair,validation,1993,274,212,876,550,81
+dair,test,1989,274,224,847,579,65
+goemo,train,25890,4287,540,15117,2096,3850
+goemo,validation,3236,554,71,1914,242,455
+goemo,test,3233,572,79,1839,255,488
