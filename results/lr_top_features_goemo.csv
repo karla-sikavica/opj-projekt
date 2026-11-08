@@ -1,0 +1,76 @@
+﻿dataset,emotion,feature,coefficient
+goemo,anger,fuck,9.204931432074334
+goemo,anger,hate,9.05800373124777
+goemo,anger,fucking,8.964299513149214
+goemo,anger,stupid,8.593749404794945
+goemo,anger,dont,7.791702737524045
+goemo,anger,annoying,7.402920326766582
+goemo,anger,not,6.560723029807573
+goemo,anger,bitch,6.450842673548716
+goemo,anger,disagree,6.244778681832661
+goemo,anger,idiot,5.886158515374843
+goemo,anger,angry,5.881021974078246
+goemo,anger,shit,5.4950466210196405
+goemo,anger,no,5.3928857832613835
+goemo,anger,annoyed,5.208657447472514
+goemo,anger,idiots,5.205119790583628
+goemo,fear,scary,16.12571867330219
+goemo,fear,scared,15.713276719702195
+goemo,fear,afraid,14.39014062817403
+goemo,fear,horrible,11.566639017003542
+goemo,fear,terrible,11.498524608181457
+goemo,fear,terrifying,11.405344271313087
+goemo,fear,worried,9.779327025254739
+goemo,fear,dangerous,9.56284549989808
+goemo,fear,nervous,8.907270766544036
+goemo,fear,fear,8.848955276938792
+goemo,fear,creepy,8.399050165273277
+goemo,fear,anxiety,8.345066221404663
+goemo,fear,horror,7.970763781338019
+goemo,fear,terrified,7.918953661043859
+goemo,fear,horrifying,7.738430984314362
+goemo,joy,lol,16.524081374801508
+goemo,joy,thanks,16.157862056080003
+goemo,joy,love,15.13781976902238
+goemo,joy,great,11.161325176339172
+goemo,joy,thank,10.83044238211269
+goemo,joy,haha,10.269491479637322
+goemo,joy,awesome,8.971300701645266
+goemo,joy,hope,8.95352412318323
+goemo,joy,good,8.750341104784717
+goemo,joy,wish,8.473293999021472
+goemo,joy,amazing,8.38844985371493
+goemo,joy,glad,8.285577621832372
+goemo,joy,thank you,8.283860332074253
+goemo,joy,funny,8.201838770283958
+goemo,joy,happy,7.413825310525786
+goemo,sadness,sorry,19.189375280930946
+goemo,sadness,sad,17.557775102558722
+goemo,sadness,sadly,14.435126541019946
+goemo,sadness,regret,9.871426625047564
+goemo,sadness,disappointing,9.1307831654221
+goemo,sadness,miss,8.537282360525316
+goemo,sadness,disappointed,8.483193585719219
+goemo,sadness,hurts,7.635137203198149
+goemo,sadness,painful,7.520376023379519
+goemo,sadness,poor,7.25716740048507
+goemo,sadness,unfortunately,6.888915253149795
+goemo,sadness,apologies,6.671664199902991
+goemo,sadness,hurt,6.529353397868757
+goemo,sadness,died,6.367972216939872
+goemo,sadness,depressing,6.329698798469616
+goemo,surprise,surprised,12.22305999389756
+goemo,surprise,curious,10.509257262414417
+goemo,surprise,confused,9.645533361861332
+goemo,surprise,why,7.996381667269971
+goemo,surprise,realized,7.916916208969814
+goemo,surprise,wow,7.891122408230399
+goemo,surprise,do you,7.828082339682854
+goemo,surprise,wonder,7.4310914881591055
+goemo,surprise,is it,6.686462937720411
+goemo,surprise,shocked,6.616115121869414
+goemo,surprise,not sure,6.568850616839107
+goemo,surprise,cant believe,6.549737268979959
+goemo,surprise,is that,6.401850963050151
+goemo,surprise,are you,6.231402793079077
+goemo,surprise,is this,6.019716264378363
