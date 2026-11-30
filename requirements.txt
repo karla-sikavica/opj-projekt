@@ -9,3 +9,5 @@ jupyter
 joblib
 scipy
 sentence-transformers
+torch
+transformers

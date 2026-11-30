@@ -1,0 +1,104 @@
+{
+  "model": "bert_goemo__on_dair",
+  "accuracy": 0.6053293112116641,
+  "macro_f1": 0.49338519348372784,
+  "weighted_f1": 0.6172509620974853,
+  "per_class": {
+    "anger": {
+      "precision": 0.3896551724137931,
+      "recall": 0.4124087591240876,
+      "f1": 0.40070921985815605,
+      "support": 274
+    },
+    "fear": {
+      "precision": 0.48514851485148514,
+      "recall": 0.4375,
+      "f1": 0.460093896713615,
+      "support": 224
+    },
+    "joy": {
+      "precision": 0.7972636815920398,
+      "recall": 0.7567886658795749,
+      "f1": 0.7764990914597214,
+      "support": 847
+    },
+    "sadness": {
+      "precision": 0.625968992248062,
+      "recall": 0.5578583765112263,
+      "f1": 0.5899543378995433,
+      "support": 579
+    },
+    "surprise": {
+      "precision": 0.1638418079096045,
+      "recall": 0.4461538461538462,
+      "f1": 0.2396694214876033,
+      "support": 65
+    }
+  },
+  "labels": [
+    "anger",
+    "fear",
+    "joy",
+    "sadness",
+    "surprise"
+  ],
+  "confusion": [
+    [
+      113,
+      35,
+      38,
+      71,
+      17
+    ],
+    [
+      28,
+      98,
+      26,
+      39,
+      33
+    ],
+    [
+      52,
+      17,
+      641,
+      77,
+      60
+    ],
+    [
+      92,
+      50,
+      76,
+      323,
+      38
+    ],
+    [
+      5,
+      2,
+      23,
+      6,
+      29
+    ]
+  ],
+  "seed": 42,
+  "base_model": "bert-base-uncased",
+  "best_epoch": 4,
+  "validation_macro_f1": 0.7564080462573394,
+  "epochs_trained": 5,
+  "batch_size": 16,
+  "learning_rate": 1e-05,
+  "scheduler": "ExponentialLR",
+  "scheduler_gamma": 0.75,
+  "max_length": 128,
+  "optimizer": "Adam",
+  "class_weights": [
+    1.2078376487053883,
+    9.588888888888889,
+    0.34252827942051994,
+    2.470419847328244,
+    1.3449350649350649
+  ],
+  "train_time_s": 2854.8881978520003,
+  "infer_ms_per_sample": 7.16449303921541,
+  "num_parameters": 109486085,
+  "peak_gpu_memory_mb": 2536.294921875
+}

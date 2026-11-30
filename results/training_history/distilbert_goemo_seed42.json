@@ -1,0 +1,45 @@
+{
+  "experiment": "distilbert_goemo",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8182349627383568,
+      "validation_macro_f1": 0.7385309451314315,
+      "train_time_s": 317.42066240300005,
+      "validation_infer_time_s": 14.358627209000133,
+      "learning_rate_next_epoch": 7.500000000000001e-06
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5220637438033897,
+      "validation_macro_f1": 0.7452552897998617,
+      "train_time_s": 320.11481506500013,
+      "validation_infer_time_s": 14.309359354999742,
+      "learning_rate_next_epoch": 5.625000000000001e-06
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4130656847764093,
+      "validation_macro_f1": 0.7530607327843987,
+      "train_time_s": 320.5614060839998,
+      "validation_infer_time_s": 14.297232556999916,
+      "learning_rate_next_epoch": 4.218750000000001e-06
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3380285787819527,
+      "validation_macro_f1": 0.756713304548069,
+      "train_time_s": 320.2236947649999,
+      "validation_infer_time_s": 14.373296427000241,
+      "learning_rate_next_epoch": 3.1640625000000007e-06
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.27741303682217916,
+      "validation_macro_f1": 0.7549953929697766,
+      "train_time_s": 320.04676888799986,
+      "validation_infer_time_s": 14.316156225000213,
+      "learning_rate_next_epoch": 2.3730468750000007e-06
+    }
+  ]
+}

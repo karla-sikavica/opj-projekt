@@ -1,0 +1,104 @@
+{
+  "model": "roberta_goemo__on_dair",
+  "accuracy": 0.6229260935143288,
+  "macro_f1": 0.5177446300055755,
+  "weighted_f1": 0.6341818158387675,
+  "per_class": {
+    "anger": {
+      "precision": 0.45,
+      "recall": 0.45985401459854014,
+      "f1": 0.4548736462093863,
+      "support": 274
+    },
+    "fear": {
+      "precision": 0.5194174757281553,
+      "recall": 0.47767857142857145,
+      "f1": 0.49767441860465117,
+      "support": 224
+    },
+    "joy": {
+      "precision": 0.8005148005148005,
+      "recall": 0.7343565525383707,
+      "f1": 0.7660098522167488,
+      "support": 847
+    },
+    "sadness": {
+      "precision": 0.6300884955752213,
+      "recall": 0.614853195164076,
+      "f1": 0.6223776223776224,
+      "support": 579
+    },
+    "surprise": {
+      "precision": 0.17391304347826086,
+      "recall": 0.4307692307692308,
+      "f1": 0.24778761061946902,
+      "support": 65
+    }
+  },
+  "labels": [
+    "anger",
+    "fear",
+    "joy",
+    "sadness",
+    "surprise"
+  ],
+  "confusion": [
+    [
+      126,
+      33,
+      39,
+      65,
+      11
+    ],
+    [
+      23,
+      107,
+      17,
+      45,
+      32
+    ],
+    [
+      54,
+      16,
+      622,
+      89,
+      66
+    ],
+    [
+      74,
+      46,
+      79,
+      356,
+      24
+    ],
+    [
+      3,
+      4,
+      20,
+      10,
+      28
+    ]
+  ],
+  "seed": 42,
+  "base_model": "roberta-base",
+  "best_epoch": 5,
+  "validation_macro_f1": 0.7711764390068572,
+  "epochs_trained": 5,
+  "batch_size": 16,
+  "learning_rate": 1e-05,
+  "scheduler": "ExponentialLR",
+  "scheduler_gamma": 0.75,
+  "max_length": 128,
+  "optimizer": "Adam",
+  "class_weights": [
+    1.2078376487053883,
+    9.588888888888889,
+    0.34252827942051994,
+    2.470419847328244,
+    1.3449350649350649
+  ],
+  "train_time_s": 3197.437350515,
+  "infer_ms_per_sample": 8.074299534439382,
+  "num_parameters": 124649477,
+  "peak_gpu_memory_mb": 2713.302734375
+}

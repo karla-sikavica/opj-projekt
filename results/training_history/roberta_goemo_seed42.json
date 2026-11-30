@@ -1,0 +1,45 @@
+{
+  "experiment": "roberta_goemo",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7952127369669654,
+      "validation_macro_f1": 0.7615790423874765,
+      "train_time_s": 609.6912296720002,
+      "validation_infer_time_s": 24.686551258000236,
+      "learning_rate_next_epoch": 7.500000000000001e-06
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5208976398703098,
+      "validation_macro_f1": 0.7387058793971812,
+      "train_time_s": 613.362577766,
+      "validation_infer_time_s": 24.928102826000213,
+      "learning_rate_next_epoch": 5.625000000000001e-06
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.42570434326759954,
+      "validation_macro_f1": 0.766443328137788,
+      "train_time_s": 612.9994048560002,
+      "validation_infer_time_s": 24.840534885000125,
+      "learning_rate_next_epoch": 4.218750000000001e-06
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.344527282732168,
+      "validation_macro_f1": 0.7561069183972042,
+      "train_time_s": 612.7454760690007,
+      "validation_infer_time_s": 24.501682438999524,
+      "learning_rate_next_epoch": 3.1640625000000007e-06
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.29045529938909065,
+      "validation_macro_f1": 0.7711764390068572,
+      "train_time_s": 611.4393773009997,
+      "validation_infer_time_s": 24.623358289999487,
+      "learning_rate_next_epoch": 2.3730468750000007e-06
+    }
+  ]
+}

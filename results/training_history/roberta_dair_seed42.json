@@ -1,0 +1,45 @@
+{
+  "experiment": "roberta_dair",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5386188499164332,
+      "validation_macro_f1": 0.8976618791087416,
+      "train_time_s": 373.72742250699997,
+      "validation_infer_time_s": 15.361200544999974,
+      "learning_rate_next_epoch": 7.500000000000001e-06
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.18004100630686784,
+      "validation_macro_f1": 0.9214926221734986,
+      "train_time_s": 379.4644736519999,
+      "validation_infer_time_s": 15.336660534999965,
+      "learning_rate_next_epoch": 5.625000000000001e-06
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.12775311197005915,
+      "validation_macro_f1": 0.9190214055233625,
+      "train_time_s": 378.68514289099994,
+      "validation_infer_time_s": 15.392670310000085,
+      "learning_rate_next_epoch": 4.218750000000001e-06
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1055588978738126,
+      "validation_macro_f1": 0.921858779406094,
+      "train_time_s": 378.49232469799995,
+      "validation_infer_time_s": 15.27005564000001,
+      "learning_rate_next_epoch": 3.1640625000000007e-06
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.09662061687192344,
+      "validation_macro_f1": 0.9172503598770314,
+      "train_time_s": 378.9615789149998,
+      "validation_infer_time_s": 15.362705345999984,
+      "learning_rate_next_epoch": 2.3730468750000007e-06
+    }
+  ]
+}

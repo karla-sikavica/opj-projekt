@@ -135,3 +135,56 @@ tar -xf data\raw\glove.twitter.27B.zip -C data\raw glove.twitter.27B.200d.txt
 ```
 
 `gensim` nije potreban (nema instalaciju za Python 3.14), GloVe se učitava izravno iz `.txt` datoteke.
+
+## Transformacijski modeli
+
+Za prepoznavanje emocija korištena su tri predtrenirana transformacijska modela:
+
+- **BERT** (`bert-base-uncased`) – koristi kontekst riječi s obje strane teksta kako bi bolje razumio njihovo značenje.
+- **RoBERTa** (`roberta-base`) – unaprijeđena verzija BERT-a, trenirana drukčijim postupkom i na većoj količini podataka.
+- **DistilBERT** (`distilbert-base-uncased`) – manja i brža verzija BERT-a, koja nastoji zadržati sličnu kvalitetu predviđanja uz manji broj parametara.
+
+Modeli su prilagođeni zadatku prepoznavanja pet emocija postupkom *fine-tuninga*. 
+
+## Fine-tuning transformer modela 
+
+BERT modeli koriste originalni tekst iz `data/processed/` i vlastiti tokenizer; ne koriste
+`features/` niti `src/preprocess.py`. Skripta `src/train_transformer.py` trenira BERT,
+RoBERTa i DistilBERT na oba dataseta, bira checkpoint prema validation macro F1 te
+zatim radi evaluaciju na vlastitom test skupu i cross-dataset testu.
+
+Pokretanje svih šest eksperimenata:
+
+```bash
+python -m src.train_transformer
+```
+
+Odabrani eksperimenti (primjer):
+
+```bash
+python -m src.train_transformer --datasets dair --models bert distilbert
+```
+
+Eksperimenti su pokretani kroz Google Colab zbog GPU-a: https://colab.research.google.com/drive/1MzgCM5IabTMOJW0J8yi3-NsfAcvGHKkp?usp=sharing
+
+Skripta koristi seed 42, `max_length=128`, batch size 16, 5 epoha, Adam (`lr=1e-5`) i
+`ExponentialLR(gamma=0.75)`. Zbog neuravnoteženosti klasa koristi se class-weighted
+CrossEntropyLoss, u skladu s pravilom navedenim u ovom README-u. Nakon svake epohe
+računa se validation macro F1, a sprema se najbolji checkpoint. Test skup se ne koristi
+za odabir epohe.
+
+Izlazi:
+
+- `models/<model>_<dataset>/` – najbolji model i pripadajući tokenizer (`save_pretrained`)
+- `results/<model>_<dataset>.json` – test metrike preko zajedničkog `evaluate()`
+- `results/<model>_<dataset>__on_<drugi_dataset>.json` – cross-dataset metrike
+- `results/training_history/<model>_<dataset>_seed42.json` – loss, validation macro F1,
+  vrijeme epohe i learning rate za svaku epohu
+- `results/predictions/` – stvarne oznake, predikcije i vjerojatnosti po klasama za test i
+  cross-dataset test; korisno za analizu mean probabilities po emociji
+
+U JSON rezultatima su dodatno spremljeni konfiguracija, najbolja epoha, ukupno vrijeme
+treniranja, inferencija u ms po primjeru, broj parametara i vršna alocirana GPU memorija.
+Za dodatne seedove pokrenite skriptu ponovno s `--seed`, primjerice `--seed 123`.
+
+
